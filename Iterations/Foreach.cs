@@ -49,7 +49,6 @@ namespace Iterations
         }
     }
 
-
     class Weekdays
     {
         protected string[] _days = ["Monday", "Tuesday", "Wensday", "Thursday", 
